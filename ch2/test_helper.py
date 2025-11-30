@@ -1,5 +1,5 @@
-from cards import Card
 import pytest
+from cards import Card
 
 
 def assert_identical(c1: Card, c2: Card):

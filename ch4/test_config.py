@@ -1,5 +1,5 @@
-from typer.testing import CliRunner
 import cards
+from typer.testing import CliRunner
 
 
 def run_cards(*params):

@@ -1,5 +1,5 @@
-import pytest
 import cards
+import pytest
 
 
 def test_no_path_raises():

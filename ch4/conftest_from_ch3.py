@@ -1,9 +1,8 @@
-import cards
-import pytest
-
-
 from pathlib import Path
 from tempfile import TemporaryDirectory
+
+import cards
+import pytest
 
 
 @pytest.fixture(scope="session")

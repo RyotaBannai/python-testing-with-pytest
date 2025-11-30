@@ -1,5 +1,6 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
+
 import cards
 import pytest
 
@@ -21,3 +22,10 @@ def test_non_empty(cards_db):
     cards_db.add_card(cards.Card("first"))
     cards_db.add_card(cards.Card("second"))
     assert cards_db.count() == 2
+
+
+def test_non_empty2(cards_db):
+    # module scoped, so previous tests' cards remain
+    cards_db.add_card(cards.Card("third"))
+    cards_db.add_card(cards.Card("fourth"))
+    assert cards_db.count() == 4
