@@ -1,5 +1,5 @@
-import pytest
 import cards
+import pytest
 from cards import Card
 from packaging.version import parse
 

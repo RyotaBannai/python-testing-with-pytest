@@ -5,7 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "faker>=38.2.0",
     "pytest>=9.0.1",
     "pytest-regex>=0.2.0",
     "ruff>=0.14.7",
+    "tox>=4.32.0",
 ]

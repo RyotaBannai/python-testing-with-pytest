@@ -1,5 +1,6 @@
-import pytest
 import cards
+import pytest
+from _pytest.mark.structures import Mark
 from cards import Card
 
 
@@ -26,11 +27,15 @@ def cards_db(session_cards_db, request, faker):
 
     # random seed
     faker.seed_instance(101)
-    m = request.node.get_closest_marker("num_cards")
+    m: Mark | None = request.node.get_closest_marker("num_cards")
     if m and len(m.args) > 0:
         num_cards = m.args[0]
         for _ in range(num_cards):
-            db.add_card(
-                Card(summary=faker.sentence(), owner=faker.first_name())
-            )
+            db.add_card(Card(summary=faker.sentence(), owner=faker.first_name()))
     return db
+
+
+# https://faker.readthedocs.io/en/master/pytest-fixtures.html
+@pytest.fixture(scope="session", autouse=True)
+def faker_session_locale():
+    return ["ja_JP"]

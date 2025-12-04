@@ -1,5 +1,5 @@
 def full_output():
-    return f"Hello, World!"
+    return "Hello, World!"
 
 
 def main():

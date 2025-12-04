@@ -19,7 +19,8 @@ dynamic = ["version", "description"]
 dependencies = [
     "tinydb==4.5.1",
     "typer==0.3.2",
-    "rich==10.7.0"
+    "rich==10.7.0",
+    "ipdb>=0.13.13",
 ]
 
 [project.optional-dependencies]

@@ -1,6 +1,7 @@
+import time
+
 import pytest
 from cards import Card, InvalidCardId
-import time
 
 
 @pytest.mark.smoke

@@ -1,6 +1,5 @@
-from cards import Card
-
 import pytest
+from cards import Card
 
 
 @pytest.mark.skip(reason="Card doesn't support < comparison yet")
